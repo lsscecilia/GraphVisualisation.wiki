@@ -97,4 +97,8 @@ Iteration 0 | Iteration 1 | Iteration 2 | Iteration 3 | Iteration 4 | Iteration 
 ![i0](https://github.com/lsscecilia/GraphVisualisation/blob/main/graphs_from_paper/output/bh/Figure_9_process/Figure_9_0.png) | ![i1](https://github.com/lsscecilia/GraphVisualisation/blob/main/graphs_from_paper/output/bh/Figure_9_process/Figure_9_1.png) |![i2](https://github.com/lsscecilia/GraphVisualisation/blob/main/graphs_from_paper/output/bh/Figure_9_process/Figure_9_2.png) | ![i3](https://github.com/lsscecilia/GraphVisualisation/blob/main/graphs_from_paper/output/bh/Figure_9_process/Figure_9_3.png) | ![i4](https://github.com/lsscecilia/GraphVisualisation/blob/main/graphs_from_paper/output/bh/Figure_9_process/Figure_9_4.png) | ![i5](https://github.com/lsscecilia/GraphVisualisation/blob/main/graphs_from_paper/output/bh/Figure_9_process/Figure_9_5.png)
 
 ### 3d graphs
-3d graphs can be found in [`graphs_from_paper/output/3d_figure/`](https://github.com/lsscecilia/GraphVisualisation/tree/main/graphs_from_paper/output/3d_figure) in .html format
+You can view the graph in this [page](https://lsscecilia.github.io/GraphVisualisation/) <br/>
+Note: it might take awhile to render all the graphs. <br/>
+
+If you want to just look at specific graphs: <br/>
+They can be found in [`graphs_from_paper/output/3d_figure/`](https://github.com/lsscecilia/GraphVisualisation/tree/main/graphs_from_paper/output/3d_figure) in .html format
